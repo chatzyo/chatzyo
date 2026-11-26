@@ -8,7 +8,8 @@ Chatzyo is a browser-based anonymous video chat platform powered by WebRTC techn
 This demo showcases basic real-time peer-to-peer communication in the browser.
 
 ## 🌐 Live Platform
-https://chatzyo.in
+- https://chatzyo.in (India)
+- https://chatzyo.live (global, with private 1-on-1 rooms)
 
 ## 🛠 Tech Stack
 - WebRTC
